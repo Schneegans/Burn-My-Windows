@@ -444,6 +444,18 @@ SPDX-License-Identifier: CC0-1.0
       <description>The color of the TV effect.</description>
     </key>
 
+    <key name="tv-scaling" type="d">
+      <default>0.5</default>
+      <summary>TV Scaling</summary>
+      <description>The windows are squished vertically to this fraction of their height.</description>
+    </key>
+
+    <key name="tv-glowing-line" type="b">
+      <default>false</default>
+      <summary>TV Glowing Line</summary>
+      <description>The windows collapse to a glowing line.</description>
+    </key>
+
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- Paint-Brush Options                                                           -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
