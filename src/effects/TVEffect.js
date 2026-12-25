@@ -42,12 +42,17 @@ export default class Effect {
   constructor() {
     this.shaderFactory = new ShaderFactory(Effect.getNick(), (shader) => {
       // Store uniform locations of newly created shaders.
-      shader._uColor = shader.get_uniform_location('uColor');
+      shader._uColor       = shader.get_uniform_location('uColor');
+      shader._uScaling     = shader.get_uniform_location('uScaling');
+      shader._uGlowingLine = shader.get_uniform_location('uGlowingLine');
 
       // Write all uniform values at the start of each animation.
       shader.connect('begin-animation', (shader, settings) => {
-        shader.set_uniform_float(
-          shader._uColor, 4, utils.parseColor(settings.get_string('tv-effect-color')));
+        // clang-format off
+        shader.set_uniform_float(shader._uColor,       4, utils.parseColor(settings.get_string('tv-effect-color')));
+        shader.set_uniform_float(shader._uScaling,     1, [settings.get_double('tv-scaling')]);
+        shader.set_uniform_float(shader._uGlowingLine, 1, [settings.get_boolean('tv-glowing-line')]);
+        // clang-format on
       });
     });
   }
@@ -79,6 +84,8 @@ export default class Effect {
   // binds all user interface elements to the respective settings keys of the profile.
   static bindPreferences(dialog) {
     dialog.bindAdjustment('tv-animation-time');
+    dialog.bindAdjustment('tv-scaling');
+    dialog.bindSwitch('tv-glowing-line');
     dialog.bindColorButton('tv-effect-color');
   }
 

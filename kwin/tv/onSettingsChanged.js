@@ -6,3 +6,6 @@
 // the effect.
 
 effect.setUniform(this.shader, 'uColor', this.readRGBAConfig('Color'));
+effect.setUniform(this.shader, 'uScaling', effect.readConfig('Scaling', 0.5));
+effect.setUniform(this.shader, 'uGlowingLine',
+                  effect.readConfig('GlowingLine', false) ? 1.0 : 0.0);
