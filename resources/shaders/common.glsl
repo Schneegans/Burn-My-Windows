@@ -11,6 +11,7 @@
 
 // SPDX-FileCopyrightText: Simon Schneegans <code@simonschneegans.de>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 //////////////////////////////////////////////////////////////////////////////////////////
 // This file is automatically included in each shader.                                  //
@@ -155,9 +156,9 @@ void setOutputColor(vec4 outColor) { cogl_color_out = outColor; }
 // Layered effects (see src/LayeredEffect.js): the effect hides the window and draws on
 // actors of its own, the "layers", which all have the same size and position. Set by
 // LayeredEffect.js; unused (and optimized away) in other effects.
-uniform float uLayer;      // 0 = surface (what's behind the window), 1 = the window
-uniform vec2  uLayerSize;  // the layer actor's size in pixels
-uniform vec4  uTexRect;    // this layer's offscreen texture, in layer pixels: x, y, w, h
+uniform float uLayer;     // 0 = surface (what's behind the window), 1 = the window
+uniform vec2 uLayerSize;  // the layer actor's size in pixels
+uniform vec4 uTexRect;    // this layer's offscreen texture, in layer pixels: x, y, w, h
 
 // The current fragment's position in the layer, in pixels.
 vec2 getLayerPx() { return uTexRect.xy + iTexCoord.st * uTexRect.zw; }

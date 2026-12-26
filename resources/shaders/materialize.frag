@@ -11,6 +11,7 @@
 
 // SPDX-FileCopyrightText: eboye <eboyee@gmail.com>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The content from common.glsl is automatically prepended to each shader effect.
 
