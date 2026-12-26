@@ -17,6 +17,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - The values of the sliders in the preferences dialog can now be typed in directly. Thanks to [@idogrf](https://github.com/idogrf) for this contribution!
 - The Fire effect can now burn windows from bottom to top. This can be configured separately for opening and closing windows. This fixes [#558](https://github.com/Schneegans/Burn-My-Windows/issues/558). Thanks to [@idogrf](https://github.com/idogrf) for this contribution!
 - The TV Effect has two new options: _Scaling_ controls how much windows are squished vertically, and with _Glowing Line_, they collapse to a glowing line and then to a dot, like on an old CRT screen. Thanks to [@r41d](https://github.com/r41d) for this contribution!
+- The Broken Glass effect has a new option _Shard Shape_: The windows can now also shatter into hexagons. This fixes [#543](https://github.com/Schneegans/Burn-My-Windows/issues/543). Thanks to [@jssrom](https://github.com/jssrom) for this contribution!
 - The KWin version now allows configuring each effect to trigger on window open only, close only, or both. Thanks to [@fileoffset](https://github.com/fileoffset) for this contribution!
 
 #### Bug Fixes
