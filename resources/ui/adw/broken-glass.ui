@@ -44,6 +44,30 @@ SPDX-License-Identifier: GPL-3.0-or-later
     </child>
 
     <child>
+      <object class="AdwComboRow" id="broken-glass-shape">
+        <property name="title" translatable="yes">Shard Shape</property>
+        <property name="model">
+          <object class="GtkStringList">
+            <items>
+              <item translatable="yes">Broken Glass</item>
+              <item translatable="yes">Hexagons</item>
+            </items>
+          </object>
+        </property>
+        <child>
+          <object class="GtkButton" id="reset-broken-glass-shape">
+            <property name="icon-name">edit-clear-symbolic</property>
+            <property name="valign">center</property>
+            <property name="tooltip-text" translatable="yes">Reset to Default Value</property>
+            <style>
+              <class name="flat" />
+            </style>
+          </object>
+        </child>
+      </object>
+    </child>
+
+    <child>
       <object class="AdwActionRow">
         <property name="title" translatable="yes">Scale</property>
         <child>

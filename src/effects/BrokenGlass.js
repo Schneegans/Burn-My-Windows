@@ -37,7 +37,9 @@ const _ = await utils.importGettext();
 // moving independently. In reality, there are only five groups of shards! Which shard  //
 // belongs to which layer is defined by the green channel of the texture                //
 // resources/img/shards.png. The red channel of the texture contains the distance to    //
-// the shard edges. This information is used to fade out the shards.                    //
+// the shard edges. This information is used to fade out the shards. If the hexagonal   //
+// shard shape is selected, the shader computes the same information procedurally       //
+// instead of reading it from the texture.                                              //
 //////////////////////////////////////////////////////////////////////////////////////////
 
 // The effect class can be used to get some metadata (like the effect's name or supported
@@ -60,6 +62,7 @@ export default class Effect {
       shader._uShardTexture = shader.get_uniform_location('uShardTexture');
       shader._uSeed         = shader.get_uniform_location('uSeed');
       shader._uEpicenter    = shader.get_uniform_location('uEpicenter');
+      shader._uShardShape   = shader.get_uniform_location('uShardShape');
       shader._uShardScale   = shader.get_uniform_location('uShardScale');
       shader._uBlowForce    = shader.get_uniform_location('uBlowForce');
       shader._uGravity      = shader.get_uniform_location('uGravity');
@@ -85,6 +88,7 @@ export default class Effect {
           // clang-format off
           shader.set_uniform_float(shader._uSeed,       2, [testMode ? 0 : Math.random(), testMode ? 0 : Math.random()]);
           shader.set_uniform_float(shader._uEpicenter,  2, [epicenterX, epicenterY]);
+          shader.set_uniform_float(shader._uShardShape, 1, [settings.get_int('broken-glass-shape')]);
           shader.set_uniform_float(shader._uShardScale, 1, [settings.get_double('broken-glass-scale')]);
           shader.set_uniform_float(shader._uBlowForce,  1, [settings.get_double('broken-glass-blow-force')]);
           shader.set_uniform_float(shader._uGravity,    1, [settings.get_double('broken-glass-gravity')]);
@@ -138,6 +142,7 @@ export default class Effect {
   // binds all user interface elements to the respective settings keys of the profile.
   static bindPreferences(dialog) {
     dialog.bindAdjustment('broken-glass-animation-time');
+    dialog.bindComboRow('broken-glass-shape');
     dialog.bindAdjustment('broken-glass-scale');
     dialog.bindAdjustment('broken-glass-gravity');
     dialog.bindAdjustment('broken-glass-blow-force');
