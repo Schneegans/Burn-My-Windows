@@ -11,6 +11,7 @@
 
 // SPDX-FileCopyrightText: Simon Schneegans <code@simonschneegans.de>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The content from common.glsl is automatically prepended to each shader effect.
 
@@ -47,7 +48,7 @@ void main() {
     // Rotate each layer a bit differently.
     float rotation = (mod(i, 2.0) - 0.5) * 0.2 * progress;
     coords         = vec2(coords.x * cos(rotation) - coords.y * sin(rotation),
-                  coords.x * sin(rotation) + coords.y * cos(rotation));
+                          coords.x * sin(rotation) + coords.y * cos(rotation));
 
     // Move down each layer a bit.
     float gravity =
