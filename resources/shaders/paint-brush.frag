@@ -11,6 +11,7 @@
 
 // SPDX-FileCopyrightText: Simon Schneegans <code@simonschneegans.de>
 // SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 
 // The content from common.glsl is automatically prepended to each shader effect.
 
@@ -27,7 +28,7 @@ float getMask(vec2 texCoord, float progress) {
   if (uForOpening) {
     return step(brush, progress);
   }
-  
+
   return step(progress, brush);
 }
 
@@ -43,8 +44,9 @@ void main() {
 
     for (float i = 0.0; i < SHADOW_STEPS; ++i) {
       vec2 shadowTexCoord = iTexCoord.st - vec2(0.0, i * SHADOW_WIDTH / SHADOW_STEPS);
-      float shadowMask = getMask(shadowTexCoord, uProgress);
-      float shadowAlpha = (1.0 - i / SHADOW_STEPS) * shadowMask * getInputColor(shadowTexCoord).a;
+      float shadowMask    = getMask(shadowTexCoord, uProgress);
+      float shadowAlpha =
+        (1.0 - i / SHADOW_STEPS) * shadowMask * getInputColor(shadowTexCoord).a;
 
       if (shadowAlpha > 0.0) {
         oColor = vec4(vec3(0.0), shadowAlpha * 0.2);
