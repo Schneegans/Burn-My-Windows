@@ -49,7 +49,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
         <property name="model">
           <object class="GtkStringList">
             <items>
-              <item translatable="yes">Broken Glass</item>
+              <item translatable="yes">Irregular</item>
               <item translatable="yes">Hexagons</item>
             </items>
           </object>
