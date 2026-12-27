@@ -484,6 +484,48 @@ vec2 rotate(vec2 a, float angle, vec2 center) {
               cos(angle) * (a.y - center.y) - sin(angle) * (a.x - center.x) + center.y);
 }
 
+// This method generates a procedural hexagonal pattern. It returns four values:
+// result.xy: This contains cell-relative coordinates for the given point.
+//            [0, 0] is in the center of a cell, [0, 1] at the upper edge,
+//            [sqrt(4.0 / 3.0), 0] at the right tip and so on.
+// result.z:  This is the distance to the closest edge. This is used for shrinking
+//            of the tiles and the sharp overlay lines.
+// result.w:  This is the distance to the closest cell center. This is used for
+//            the glow effect.
+vec4 getHexagons(vec2 p) {
+
+  // Length of a cell's edge.
+  float edgeLength = sqrt(4.0 / 3.0);
+
+  // The hexgrid repeats after this distance.
+  vec2 scale = vec2(3.0 * edgeLength, 2.0);
+
+  // This is a repeating grid of scale-sized cells. Y-values are in the
+  // interval [-1...1], X-value in [-1.5*edgeLength...1.5*edgeLength].
+  vec2 a    = mod(p, scale) - scale * 0.5;
+  vec2 aAbs = abs(a);
+
+  // This is the same as above, but offset by half scale.
+  vec2 b    = mod(p + scale * 0.5, scale) - scale * 0.5;
+  vec2 bAbs = abs(b);
+
+  // Distance to closer edge, diagonally or horizontally.
+  // Once for cell set A and once for cell set B.
+  float distA = max(aAbs.x / edgeLength + aAbs.y * 0.5, aAbs.y);
+  float distB = max(bAbs.x / edgeLength + bAbs.y * 0.5, bAbs.y);
+
+  // Minimum of both is distance to closest edge.
+  float dist = 1.0 - min(distA, distB);
+
+  // We use the radial distance to the center for glow.
+  float glow = min(dot(a, a), dot(b, b)) / 1.5;
+
+  // Take cell-relative coordinates from the closer cell.
+  vec2 cellCoords = distA < distB ? a : b;
+
+  return vec4(cellCoords, dist, glow);
+}
+
 // --------------------------------------------------------------------------------- noise
 
 // These noise algorithms are based on implementations by various authors from

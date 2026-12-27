@@ -17,6 +17,7 @@
 uniform sampler2D uShardTexture;
 uniform vec2 uSeed;
 uniform vec2 uEpicenter;
+uniform float uShardShape;  // 0: broken glass, 1: hexagons
 uniform float uShardScale;
 uniform float uBlowForce;
 uniform float uGravity;
@@ -24,6 +25,32 @@ uniform float uGravity;
 const float SHARD_LAYERS = 5.0;
 const float ACTOR_SCALE  = 2.0;
 const float PADDING      = ACTOR_SCALE / 2.0 - 0.5;
+
+// The number of hexagon rows which fit into one repetition of the shard texture. With
+// this value, the hexagons are about as large as the bigger glass shards.
+const float HEXAGON_ROWS = 10.0;
+
+// Returns two values in [0..1] for the shard at the given position. The first is the
+// distance to the closest edge of the shard, it is zero directly at the edge. The second
+// is a random value which is the same everywhere on the shard.
+vec2 getShard(vec2 coords) {
+
+  // The glass shards are stored in a texture.
+  if (uShardShape < 0.5) {
+    return texture2D(uShardTexture, coords).rg;
+  }
+
+  // The hexagons are computed on-the-fly. Each of them is two units high.
+  coords *= 2.0 * HEXAGON_ROWS;
+  vec4 hex = getHexagons(coords);
+
+  // hex.xy is relative to the center of the hexagon, so this is the same for all pixels of
+  // a hexagon. The centers are multiples of (sqrt(3), 1). We round to get rid of numerical
+  // errors, as these would result in different random values within one hexagon.
+  vec2 cell = floor((coords - hex.xy) / vec2(sqrt(3.0), 1.0) + 0.5);
+
+  return vec2(hex.z, hash12(cell));
+}
 
 void main() {
   vec4 oColor = vec4(0.0);
@@ -57,11 +84,11 @@ void main() {
     // Restore correct position.
     coords += uEpicenter;
 
-    // Retrieve information from the shard texture for our layer.
+    // Retrieve information on the shard at this position of our layer.
     vec2 shardCoords = (coords + uSeed) * uSize / uShardScale / 500.0;
-    vec2 shardMap    = texture2D(uShardTexture, shardCoords).rg;
+    vec2 shardMap    = getShard(shardCoords);
 
-    // The green channel contains a random value in [0..1] for each shard. We
+    // The second component contains a random value in [0..1] for each shard. We
     // discretize this into SHARD_LAYERS bins and check if our layer falls into
     // the bin of the current shard.
     float shardGroup = floor(shardMap.g * SHARD_LAYERS * 0.999);
