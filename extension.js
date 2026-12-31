@@ -41,6 +41,7 @@ import Matrix from './src/effects/Matrix.js';
 import Morph from './src/effects/Morph.js';
 import Mushroom from './src/effects/Mushroom.js';
 import PaintBrush from './src/effects/PaintBrush.js';
+import Paper from './src/effects/Paper.js';
 import Pixelate from './src/effects/Pixelate.js';
 import PixelWheel from './src/effects/PixelWheel.js';
 import PixelWipe from './src/effects/PixelWipe.js';
@@ -80,6 +81,7 @@ export default class BurnMyWindows extends Extension {
   enable() {
 
     // New effects must be registered here and in prefs.js.
+    // clang-format off
     this._ALL_EFFECTS = [
       new AperturePanels(),
       new Apparition(),
@@ -99,6 +101,7 @@ export default class BurnMyWindows extends Extension {
       new Morph(),
       new Mushroom(),
       new PaintBrush(),
+      new Paper(),
       new Pixelate(),
       new PixelWheel(),
       new PixelWipe(),
@@ -114,6 +117,7 @@ export default class BurnMyWindows extends Extension {
       new Wisps(),
       new Wormhole()
     ];
+    // clang-format on
 
     // Load all of our resources.
     this._resources =
