@@ -44,6 +44,7 @@ import Matrix from './src/effects/Matrix.js';
 import Morph from './src/effects/Morph.js';
 import Mushroom from './src/effects/Mushroom.js';
 import PaintBrush from './src/effects/PaintBrush.js';
+import Paper from './src/effects/Paper.js';
 import Pixelate from './src/effects/Pixelate.js';
 import PixelWheel from './src/effects/PixelWheel.js';
 import PixelWipe from './src/effects/PixelWipe.js';
@@ -83,15 +84,17 @@ export default class BurnMyWindowsPreferences extends ExtensionPreferences {
     window.set_default_size(650, 750);
 
     // New effects must be registered here and in extension.js.
+    // clang-format off
     this._ALL_EFFECTS = [
-      AperturePanels, Apparition, AuraGlow,   BrokenGlass, Doom,
-      EnergizeA,      EnergizeB,  Fire,       Focus,       Glide,
-      Glitch,         Hexagon,    Incinerate, Materialize, Matrix,
-      Morph,          Mushroom,   PaintBrush, Pixelate,    PixelWheel,
-      PixelWipe,      Portal,     RGBWarp,    Shredder,    SnapOfDisintegration,
-      TeamRocket,     TRexAttack, TVEffect,   TVGlitch,    VenetianBlinds,
-      Wisps,          Wormhole,
+      AperturePanels,       Apparition, AuraGlow,   BrokenGlass, Doom,
+      EnergizeA,            EnergizeB,  Fire,       Focus,       Glide,
+      Glitch,               Hexagon,    Incinerate, Materialize, Matrix,
+      Morph,                Mushroom,   PaintBrush, Paper,       Pixelate,
+      PixelWheel,           PixelWipe,  Portal,     RGBWarp,     Shredder,
+      SnapOfDisintegration, TeamRocket, TRexAttack, TVEffect,    TVGlitch,
+      VenetianBlinds,       Wisps,      Wormhole,
     ];
+    // clang-format on
 
 
     // Load all of our resources.

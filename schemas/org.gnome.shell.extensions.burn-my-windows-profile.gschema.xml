@@ -479,6 +479,29 @@ SPDX-License-Identifier: CC0-1.0
     </key>
 
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+    <!-- Paper Options                                                                 -->
+    <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+
+    <key name="paper-enable-effect" type="b">
+      <default>false</default>
+      <summary>Paper Enable Effect</summary>
+      <description>Use the Paper effect.</description>
+    </key>
+
+    <key name="paper-animation-time" type="i">
+      <default>1600</default>
+      <summary>Paper Animation Time</summary>
+      <description>The time the Paper effect takes.</description>
+    </key>
+
+    <key name="paper-back-color" type="s">
+      <default>"rgb(240, 236, 228)"</default>
+      <summary>Paper Back Color</summary>
+      <description>The color of the back of the paper, which shows where the window is folded over.</description>
+    </key>
+
+
+    <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
     <!-- T-Rex Attack Options                                                          -->
     <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
 

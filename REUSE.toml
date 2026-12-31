@@ -28,6 +28,12 @@ SPDX-FileCopyrightText = "Simon Schneegans <code@simonschneegans.de>"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "resources/img/paper-*"
+precedence = "override"
+SPDX-FileCopyrightText = "Kevin Langman <klangman@gmail.com>"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "docs/pics/**"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "Simon Schneegans <code@simonschneegans.de>"
