@@ -47,6 +47,7 @@ This extension is not only more useless than the cube, but it is also much more 
 | **Morph** <br> Melt your windows slowly into existence.                                                                                                                           | <img src ="docs/pics/morph.gif" />                                                    |
 | **Mushroom** <br> Inspired by your favorite italian plumber!                                                                                                                      | <img src ="docs/pics/mushroom.gif" />                                                 |
 | **Paint Brush** <br> Paint or erase your windows with a thick paint brush.                                                                                                        | <img src ="docs/pics/paint-brush.gif" />                                              |
+| **Paper** <br> No one needs those windows anymore!                                                                                                                                | <img src ="docs/pics/paper.gif" />                                                    |
 | **Pixelate** <br> Pixelate your windows and randomly hide pixels until the entire window is gone.                                                                                 | <img src ="docs/pics/pixelate.gif" />                                                 |
 | **Pixel Wheel** <br> This simple effect pixelates the window and hides the pixels in a wheel-like fashion.                                                                        | <img src ="docs/pics/pixel-wheel.gif" />                                              |
 | **Pixel Wipe** <br> This effect pixelates the window and hides the pixels radially, starting from the pointer position.                                                           | <img src ="docs/pics/pixel-wipe.gif" />                                               |
@@ -258,7 +259,7 @@ tar -xf burn_my_windows_kwin5.tar.gz -C ~/.local/share/kwin/effects
 tar -xf burn_my_windows_kwin6.tar.gz -C ~/.local/share/kwin/effects
 ```
 
-Then select the desired effects in the system settings under "Desktop Effects". 
+Then select the desired effects in the system settings under "Desktop Effects".
 
 If you are on Plasma 6.x.x, the effects might not appear under "Desktop Effects", but instead under "Animations". Then you can select the effect you want in "Window open/close".
 
