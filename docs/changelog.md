@@ -5,11 +5,13 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Changelog of the Burn-My-Windows Extension
 
-## [unreleased]
+## [Burn My Windows 50](https://github.com/schneegans/Burn-My-Windows/releases/tag/v50)
 
-**Release Date:** TBD
+**Release Date:** 2027-01-02
 
 #### New Features
+
+<a href="https://youtu.be/XLNK4bIAg2M"><img align="right" src ="pics/bmw50.jpg" /></a>
 
 - **Four new effects: Aperture Panels, Morph, Paper, and Wormhole!** Some of these new effects use a new effect-layering system that allows the effect to incorporate the wallpaper and / or the windows behind it. Thanks to [@klangman](https://github.com/klangman) for porting this from [CinnamonBurnMyWindows](https://github.com/klangman/CinnamonBurnMyWindows) to Burn My Windows!
 - **One more new effect: Materialize!** Windows pop up as a flat, tinted panel which grows to full size in a few stuttering steps before the actual window content appears. It is inspired by the computer screens in The Matrix Resurrections and uses the system accent color by default. Thanks to [@eboye](https://github.com/eboye) for this contribution!
