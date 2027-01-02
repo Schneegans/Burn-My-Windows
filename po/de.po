@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Burn-My-Windows\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 13:18+0300\n"
+"POT-Creation-Date: 2027-01-02 07:06+0100\n"
 "PO-Revision-Date: 2026-08-02 10:01+0000\n"
 "Last-Translator: numerfolt <numerfolt@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/burn-my-windows/"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2026.8.dev0\n"
 
-#: src/effects/AperturePanels.js:153
+#: src/effects/AperturePanels.js:186
 msgid "Aperture Panels"
 msgstr ""
 
@@ -31,7 +31,7 @@ msgstr "Geistererscheinung"
 msgid "Aura Glow"
 msgstr "Auraglühen"
 
-#: src/effects/BrokenGlass.js:132
+#: src/effects/BrokenGlass.js:136
 msgid "Broken Glass"
 msgstr "Zerbrochenes Glas"
 
@@ -103,7 +103,7 @@ msgstr ""
 msgid "Matrix"
 msgstr "Matrix"
 
-#: src/effects/Morph.js:118
+#: src/effects/Morph.js:119
 msgid "Morph"
 msgstr ""
 
@@ -143,7 +143,11 @@ msgstr "Funkeln ✨"
 msgid "Paint Brush"
 msgstr "Malpinsel"
 
-#: src/effects/Pixelate.js:74
+#: src/effects/Paper.js:346
+msgid "Paper"
+msgstr ""
+
+#: src/effects/Pixelate.js:74 resources/ui/adw/morph.ui:53
 msgid "Pixelate"
 msgstr "Verpixeln"
 
@@ -179,7 +183,7 @@ msgstr "Team Rocket"
 msgid "T-Rex Attack"
 msgstr "T-Rex-Angriff"
 
-#: src/effects/TVEffect.js:73
+#: src/effects/TVEffect.js:78
 msgid "TV Effect"
 msgstr "TV-Effekt"
 
@@ -199,23 +203,23 @@ msgstr "Irrlichter"
 msgid "Wormhole"
 msgstr ""
 
-#: prefs.js:263
+#: prefs.js:266
 msgid "Preview this effect"
 msgstr "Vorschau des Effekts"
 
-#: prefs.js:340
+#: prefs.js:343
 msgid "Burn-My-Windows has been updated!"
 msgstr "Burn-My-Windows wurde aktualisiert!"
 
-#: prefs.js:341 resources/ui/common/menus.ui:17
+#: prefs.js:344 resources/ui/common/menus.ui:17
 msgid "View Changelog"
 msgstr "Changelog anzeigen"
 
-#: prefs.js:523
+#: prefs.js:526
 msgid "Delete this Profile?"
 msgstr "Dieses Profil löschen?"
 
-#: prefs.js:524
+#: prefs.js:527
 msgid ""
 "The current effect profile with all its effect settings will be permanently "
 "lost."
@@ -223,202 +227,374 @@ msgstr ""
 "Das aktuelle Effektprofil mit all seinen Effekteinstellungen geht dauerhaft "
 "verloren."
 
-#: prefs.js:527
+#: prefs.js:530
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: prefs.js:532
+#: prefs.js:535
 msgid "Delete"
 msgstr "Löschen"
 
-#: prefs.js:764 resources/ui/adw/prefs.ui:103
+#: prefs.js:777 resources/ui/adw/prefs.ui:103
 msgid "Opening Windows"
 msgstr "Fenster öffnen"
 
-#: prefs.js:765 resources/ui/adw/prefs.ui:104
+#: prefs.js:778 resources/ui/adw/prefs.ui:104
 msgid "Closing Windows"
 msgstr "Fenster schließen"
 
-#: prefs.js:766 resources/ui/adw/prefs.ui:118
+#: prefs.js:779 resources/ui/adw/prefs.ui:118
 msgid "Normal Windows"
 msgstr "Normale Fenster"
 
-#: prefs.js:767 resources/ui/adw/prefs.ui:119
+#: prefs.js:780 resources/ui/adw/prefs.ui:119
 msgid "Dialog Windows"
 msgstr "Dialogfenster"
 
-#: prefs.js:768 resources/ui/adw/prefs.ui:133
+#: prefs.js:781 resources/ui/adw/prefs.ui:133
 msgid "Default Color Scheme"
 msgstr "Standard-Farbschema"
 
-#: prefs.js:769 resources/ui/adw/prefs.ui:134
+#: prefs.js:782 resources/ui/adw/prefs.ui:134
 msgid "Dark Color Scheme"
 msgstr "Dunkles Farbschema"
 
-#: prefs.js:770 resources/ui/adw/prefs.ui:148
+#: prefs.js:783 resources/ui/adw/prefs.ui:148
 msgid "On Battery"
 msgstr "Im Akkubetrieb"
 
-#: prefs.js:771 resources/ui/adw/prefs.ui:149
+#: prefs.js:784 resources/ui/adw/prefs.ui:149
 msgid "Plugged In"
 msgstr "Im Netzbetrieb"
 
-#: prefs.js:772 resources/ui/adw/prefs.ui:163
+#: prefs.js:785 resources/ui/adw/prefs.ui:163
 msgid "Power-Saver Mode"
 msgstr "Energiesparmodus"
 
-#: prefs.js:773 resources/ui/adw/prefs.ui:164
+#: prefs.js:786 resources/ui/adw/prefs.ui:164
 msgid "Balanced Mode"
 msgstr "Ausgewogener Modus"
 
-#: prefs.js:774 resources/ui/adw/prefs.ui:165
+#: prefs.js:787 resources/ui/adw/prefs.ui:165
 msgid "Performance Mode"
 msgstr "Leistungsmodus"
 
-#: prefs.js:775 resources/ui/adw/prefs.ui:166
+#: prefs.js:788 resources/ui/adw/prefs.ui:166
 msgid "Power Saver or Balanced"
 msgstr "Energiesparmodus oder Ausgeglichen"
 
-#: prefs.js:776 resources/ui/adw/prefs.ui:167
+#: prefs.js:789 resources/ui/adw/prefs.ui:167
 msgid "Balanced or Performance"
 msgstr "Ausgewogen oder Leistungsmodus"
 
-#: prefs.js:781 resources/ui/adw/prefs.ui:183
+#: prefs.js:794 resources/ui/adw/prefs.ui:183
 msgid "High Priority"
 msgstr "Hohe Priorität"
 
-#: prefs.js:787
+#: prefs.js:800
 msgid "Standard Profile"
 msgstr "Standardprofil"
 
 #. Translators: %s will be replaced by the effect's name.
-#: prefs.js:867
+#: prefs.js:880
 #, javascript-format
 msgid "Preview for %s"
 msgstr "Vorschau für %s"
 
-#: prefs.js:886
+#: prefs.js:899
 msgid "Close this Window to Preview the Effect!"
 msgstr "Schließen Sie dieses Fenster, um eine Vorschau des Effekts anzuzeigen!"
 
-#: resources/ui/adw/apparition.ui:15 resources/ui/adw/aura-glow.ui:13
-#: resources/ui/adw/broken-glass.ui:15 resources/ui/adw/doom.ui:14
-#: resources/ui/adw/energize-a.ui:14 resources/ui/adw/energize-b.ui:15
-#: resources/ui/adw/focus.ui:35 resources/ui/adw/glide.ui:14
-#: resources/ui/adw/glitch.ui:14 resources/ui/adw/hexagon.ui:14
-#: resources/ui/adw/incinerate.ui:14 resources/ui/adw/materialize.ui:14
-#: resources/ui/adw/matrix.ui:14 resources/ui/adw/mushroom.ui:17
-#: resources/ui/adw/paint-brush.ui:14 resources/ui/adw/pixelate.ui:14
-#: resources/ui/adw/pixel-wheel.ui:14 resources/ui/adw/pixel-wipe.ui:14
-#: resources/ui/adw/portal.ui:14 resources/ui/adw/rgbwarp.ui:17
-#: resources/ui/adw/snap.ui:14 resources/ui/adw/team-rocket.ui:17
-#: resources/ui/adw/trex.ui:14 resources/ui/adw/tv-glitch.ui:14
-#: resources/ui/adw/tv.ui:14 resources/ui/adw/wisps.ui:14
-#: resources/ui/adw/aperture-panels.ui:14 resources/ui/adw/fire.ui:30
-#: resources/ui/adw/morph.ui:14 resources/ui/adw/wormhole.ui:14
-#: resources/ui/adw/shredder.ui:14 resources/ui/adw/venetian-blinds.ui:14
+#: resources/ui/common/menus.ui:13
+msgid "Visit Homepage"
+msgstr "Homepage besuchen"
+
+#: resources/ui/common/menus.ui:21
+msgid "View Matching Wallpapers"
+msgstr "Passende Bildschirmhintergründe anzeigen"
+
+#: resources/ui/common/menus.ui:25
+msgid "View Donors Hall-of-Fame"
+msgstr "Unterstützer-Hall-of-Fame anzeigen"
+
+#: resources/ui/common/menus.ui:31
+msgid "Donate"
+msgstr "Spenden"
+
+#: resources/ui/common/menus.ui:50
+msgid "Report a Bug"
+msgstr "Fehler melden"
+
+#: resources/ui/common/menus.ui:54
+msgid "Create an Effect"
+msgstr "Einen Effekt hinzufügen"
+
+#: resources/ui/common/menus.ui:58
+msgid "Translate"
+msgstr "Übersetzen"
+
+#: resources/ui/common/menus.ui:64
+msgid "Open Effect-Profile Directory"
+msgstr "Effektprofil-Verzeichnis öffnen"
+
+#: resources/ui/common/menus.ui:70
+msgid "About Burn-My-Windows"
+msgstr "Über Burn-My-Windows"
+
+#: resources/ui/common/menus.ui:81
+msgid "Add New Profile..."
+msgstr "Neues Profil hinzufügen..."
+
+#: resources/ui/adw/broken-glass.ui:15 resources/ui/adw/tv-glitch.ui:14
+#: resources/ui/adw/glitch.ui:14 resources/ui/adw/matrix.ui:14
+#: resources/ui/adw/wormhole.ui:14 resources/ui/adw/doom.ui:14
+#: resources/ui/adw/rgbwarp.ui:17 resources/ui/adw/paint-brush.ui:14
+#: resources/ui/adw/trex.ui:14 resources/ui/adw/wisps.ui:14
+#: resources/ui/adw/aura-glow.ui:13 resources/ui/adw/energize-b.ui:15
+#: resources/ui/adw/materialize.ui:14 resources/ui/adw/pixel-wheel.ui:14
+#: resources/ui/adw/glide.ui:14 resources/ui/adw/paper.ui:14
+#: resources/ui/adw/apparition.ui:15 resources/ui/adw/portal.ui:14
+#: resources/ui/adw/incinerate.ui:14 resources/ui/adw/hexagon.ui:14
+#: resources/ui/adw/venetian-blinds.ui:14 resources/ui/adw/shredder.ui:14
+#: resources/ui/adw/fire.ui:30 resources/ui/adw/team-rocket.ui:17
+#: resources/ui/adw/pixel-wipe.ui:14 resources/ui/adw/morph.ui:14
+#: resources/ui/adw/snap.ui:14 resources/ui/adw/focus.ui:35
+#: resources/ui/adw/aperture-panels.ui:14 resources/ui/adw/mushroom.ui:17
+#: resources/ui/adw/energize-a.ui:14 resources/ui/adw/pixelate.ui:14
+#: resources/ui/adw/tv.ui:14
 msgid "Animation Time [ms]"
 msgstr "Animationszeit [ms]"
 
-#: resources/ui/adw/apparition.ui:37 resources/ui/adw/apparition.ui:70
-#: resources/ui/adw/apparition.ui:103 resources/ui/adw/apparition.ui:136
-#: resources/ui/adw/apparition.ui:169 resources/ui/adw/aura-glow.ui:35
-#: resources/ui/adw/aura-glow.ui:58 resources/ui/adw/aura-glow.ui:101
-#: resources/ui/adw/aura-glow.ui:134 resources/ui/adw/aura-glow.ui:167
-#: resources/ui/adw/aura-glow.ui:200 resources/ui/adw/aura-glow.ui:233
-#: resources/ui/adw/aura-glow.ui:266 resources/ui/adw/broken-glass.ui:37
-#: resources/ui/adw/broken-glass.ui:70 resources/ui/adw/broken-glass.ui:103
-#: resources/ui/adw/broken-glass.ui:136 resources/ui/adw/broken-glass.ui:159
-#: resources/ui/adw/doom.ui:36 resources/ui/adw/doom.ui:69
-#: resources/ui/adw/doom.ui:102 resources/ui/adw/doom.ui:135
-#: resources/ui/adw/energize-a.ui:36 resources/ui/adw/energize-a.ui:69
-#: resources/ui/adw/energize-a.ui:94 resources/ui/adw/energize-b.ui:37
-#: resources/ui/adw/energize-b.ui:70 resources/ui/adw/energize-b.ui:95
-#: resources/ui/adw/focus.ui:50 resources/ui/adw/focus.ui:76
-#: resources/ui/adw/focus.ui:102 resources/ui/adw/glide.ui:36
+#: resources/ui/adw/broken-glass.ui:37 resources/ui/adw/broken-glass.ui:61
+#: resources/ui/adw/broken-glass.ui:94 resources/ui/adw/broken-glass.ui:127
+#: resources/ui/adw/broken-glass.ui:160 resources/ui/adw/broken-glass.ui:183
+#: resources/ui/adw/tv-glitch.ui:36 resources/ui/adw/tv-glitch.ui:69
+#: resources/ui/adw/tv-glitch.ui:102 resources/ui/adw/tv-glitch.ui:135
+#: resources/ui/adw/tv-glitch.ui:160 resources/ui/adw/glitch.ui:36
+#: resources/ui/adw/glitch.ui:69 resources/ui/adw/glitch.ui:102
+#: resources/ui/adw/glitch.ui:135 resources/ui/adw/glitch.ui:160
+#: resources/ui/adw/matrix.ui:36 resources/ui/adw/matrix.ui:69
+#: resources/ui/adw/matrix.ui:102 resources/ui/adw/matrix.ui:135
+#: resources/ui/adw/matrix.ui:160 resources/ui/adw/matrix.ui:185
+#: resources/ui/adw/wormhole.ui:36 resources/ui/adw/wormhole.ui:69
+#: resources/ui/adw/wormhole.ui:102 resources/ui/adw/wormhole.ui:135
+#: resources/ui/adw/wormhole.ui:169 resources/ui/adw/doom.ui:36
+#: resources/ui/adw/doom.ui:69 resources/ui/adw/doom.ui:102
+#: resources/ui/adw/doom.ui:135 resources/ui/adw/rgbwarp.ui:42
+#: resources/ui/adw/rgbwarp.ui:81 resources/ui/adw/rgbwarp.ui:118
+#: resources/ui/adw/rgbwarp.ui:155 resources/ui/adw/rgbwarp.ui:192
+#: resources/ui/adw/paint-brush.ui:36 resources/ui/adw/paint-brush.ui:69
+#: resources/ui/adw/trex.ui:36 resources/ui/adw/trex.ui:69
+#: resources/ui/adw/trex.ui:102 resources/ui/adw/trex.ui:135
+#: resources/ui/adw/trex.ui:160 resources/ui/adw/wisps.ui:36
+#: resources/ui/adw/wisps.ui:69 resources/ui/adw/wisps.ui:110
+#: resources/ui/adw/aura-glow.ui:35 resources/ui/adw/aura-glow.ui:58
+#: resources/ui/adw/aura-glow.ui:101 resources/ui/adw/aura-glow.ui:134
+#: resources/ui/adw/aura-glow.ui:167 resources/ui/adw/aura-glow.ui:200
+#: resources/ui/adw/aura-glow.ui:233 resources/ui/adw/aura-glow.ui:266
+#: resources/ui/adw/energize-b.ui:37 resources/ui/adw/energize-b.ui:70
+#: resources/ui/adw/energize-b.ui:95 resources/ui/adw/materialize.ui:36
+#: resources/ui/adw/materialize.ui:69 resources/ui/adw/materialize.ui:103
+#: resources/ui/adw/materialize.ui:125 resources/ui/adw/materialize.ui:150
+#: resources/ui/adw/pixel-wheel.ui:36 resources/ui/adw/pixel-wheel.ui:69
+#: resources/ui/adw/pixel-wheel.ui:102 resources/ui/adw/glide.ui:36
 #: resources/ui/adw/glide.ui:69 resources/ui/adw/glide.ui:102
 #: resources/ui/adw/glide.ui:135 resources/ui/adw/glide.ui:168
-#: resources/ui/adw/glitch.ui:36 resources/ui/adw/glitch.ui:69
-#: resources/ui/adw/glitch.ui:102 resources/ui/adw/glitch.ui:135
-#: resources/ui/adw/glitch.ui:160 resources/ui/adw/hexagon.ui:36
+#: resources/ui/adw/paper.ui:36 resources/ui/adw/paper.ui:59
+#: resources/ui/adw/apparition.ui:37 resources/ui/adw/apparition.ui:70
+#: resources/ui/adw/apparition.ui:103 resources/ui/adw/apparition.ui:136
+#: resources/ui/adw/apparition.ui:169 resources/ui/adw/portal.ui:36
+#: resources/ui/adw/portal.ui:69 resources/ui/adw/portal.ui:102
+#: resources/ui/adw/portal.ui:135 resources/ui/adw/portal.ui:160
+#: resources/ui/adw/incinerate.ui:36 resources/ui/adw/incinerate.ui:69
+#: resources/ui/adw/incinerate.ui:102 resources/ui/adw/incinerate.ui:125
+#: resources/ui/adw/incinerate.ui:150 resources/ui/adw/hexagon.ui:36
 #: resources/ui/adw/hexagon.ui:69 resources/ui/adw/hexagon.ui:102
 #: resources/ui/adw/hexagon.ui:127 resources/ui/adw/hexagon.ui:152
-#: resources/ui/adw/hexagon.ui:175 resources/ui/adw/incinerate.ui:36
-#: resources/ui/adw/incinerate.ui:69 resources/ui/adw/incinerate.ui:102
-#: resources/ui/adw/incinerate.ui:125 resources/ui/adw/incinerate.ui:150
-#: resources/ui/adw/materialize.ui:36 resources/ui/adw/materialize.ui:69
-#: resources/ui/adw/materialize.ui:103 resources/ui/adw/materialize.ui:125
-#: resources/ui/adw/materialize.ui:150 resources/ui/adw/matrix.ui:36
-#: resources/ui/adw/matrix.ui:69 resources/ui/adw/matrix.ui:102
-#: resources/ui/adw/matrix.ui:135 resources/ui/adw/matrix.ui:160
-#: resources/ui/adw/matrix.ui:185 resources/ui/adw/mushroom.ui:42
+#: resources/ui/adw/hexagon.ui:175 resources/ui/adw/venetian-blinds.ui:36
+#: resources/ui/adw/venetian-blinds.ui:69
+#: resources/ui/adw/venetian-blinds.ui:102
+#: resources/ui/adw/venetian-blinds.ui:124
+#: resources/ui/adw/venetian-blinds.ui:146 resources/ui/adw/shredder.ui:36
+#: resources/ui/adw/shredder.ui:69 resources/ui/adw/shredder.ui:102
+#: resources/ui/adw/shredder.ui:124 resources/ui/adw/fire.ui:52
+#: resources/ui/adw/fire.ui:85 resources/ui/adw/fire.ui:118
+#: resources/ui/adw/fire.ui:141 resources/ui/adw/fire.ui:163
+#: resources/ui/adw/fire.ui:185 resources/ui/adw/fire.ui:207
+#: resources/ui/adw/fire.ui:265 resources/ui/adw/team-rocket.ui:42
+#: resources/ui/adw/team-rocket.ui:80 resources/ui/adw/team-rocket.ui:102
+#: resources/ui/adw/team-rocket.ui:139 resources/ui/adw/team-rocket.ui:176
+#: resources/ui/adw/team-rocket.ui:214 resources/ui/adw/team-rocket.ui:251
+#: resources/ui/adw/pixel-wipe.ui:36 resources/ui/adw/pixel-wipe.ui:69
+#: resources/ui/adw/morph.ui:36 resources/ui/adw/morph.ui:61
+#: resources/ui/adw/morph.ui:94 resources/ui/adw/snap.ui:36
+#: resources/ui/adw/snap.ui:69 resources/ui/adw/snap.ui:94
+#: resources/ui/adw/focus.ui:50 resources/ui/adw/focus.ui:76
+#: resources/ui/adw/focus.ui:102 resources/ui/adw/aperture-panels.ui:36
+#: resources/ui/adw/aperture-panels.ui:70
+#: resources/ui/adw/aperture-panels.ui:98
+#: resources/ui/adw/aperture-panels.ui:123
+#: resources/ui/adw/aperture-panels.ui:151
+#: resources/ui/adw/aperture-panels.ui:178
+#: resources/ui/adw/aperture-panels.ui:201
+#: resources/ui/adw/aperture-panels.ui:223 resources/ui/adw/mushroom.ui:42
 #: resources/ui/adw/mushroom.ui:99 resources/ui/adw/mushroom.ui:137
 #: resources/ui/adw/mushroom.ui:175 resources/ui/adw/mushroom.ui:209
 #: resources/ui/adw/mushroom.ui:243 resources/ui/adw/mushroom.ui:281
 #: resources/ui/adw/mushroom.ui:319 resources/ui/adw/mushroom.ui:357
-#: resources/ui/adw/mushroom.ui:427 resources/ui/adw/paint-brush.ui:36
-#: resources/ui/adw/paint-brush.ui:69 resources/ui/adw/pixelate.ui:36
-#: resources/ui/adw/pixelate.ui:69 resources/ui/adw/pixelate.ui:102
-#: resources/ui/adw/pixel-wheel.ui:36 resources/ui/adw/pixel-wheel.ui:69
-#: resources/ui/adw/pixel-wheel.ui:102 resources/ui/adw/pixel-wipe.ui:36
-#: resources/ui/adw/pixel-wipe.ui:69 resources/ui/adw/portal.ui:36
-#: resources/ui/adw/portal.ui:69 resources/ui/adw/portal.ui:102
-#: resources/ui/adw/portal.ui:135 resources/ui/adw/portal.ui:160
-#: resources/ui/adw/rgbwarp.ui:42 resources/ui/adw/rgbwarp.ui:81
-#: resources/ui/adw/rgbwarp.ui:118 resources/ui/adw/rgbwarp.ui:155
-#: resources/ui/adw/rgbwarp.ui:192 resources/ui/adw/snap.ui:36
-#: resources/ui/adw/snap.ui:69 resources/ui/adw/snap.ui:94
-#: resources/ui/adw/team-rocket.ui:42 resources/ui/adw/team-rocket.ui:80
-#: resources/ui/adw/team-rocket.ui:102 resources/ui/adw/team-rocket.ui:139
-#: resources/ui/adw/team-rocket.ui:176 resources/ui/adw/team-rocket.ui:214
-#: resources/ui/adw/team-rocket.ui:251 resources/ui/adw/trex.ui:36
-#: resources/ui/adw/trex.ui:69 resources/ui/adw/trex.ui:102
-#: resources/ui/adw/trex.ui:135 resources/ui/adw/trex.ui:160
-#: resources/ui/adw/tv-glitch.ui:36 resources/ui/adw/tv-glitch.ui:69
-#: resources/ui/adw/tv-glitch.ui:102 resources/ui/adw/tv-glitch.ui:135
-#: resources/ui/adw/tv-glitch.ui:160 resources/ui/adw/tv.ui:36
-#: resources/ui/adw/tv.ui:61 resources/ui/adw/wisps.ui:36
-#: resources/ui/adw/wisps.ui:69 resources/ui/adw/wisps.ui:110
-#: resources/ui/adw/aperture-panels.ui:36
-#: resources/ui/adw/aperture-panels.ui:70
-#: resources/ui/adw/aperture-panels.ui:98
-#: resources/ui/adw/aperture-panels.ui:123
-#: resources/ui/adw/aperture-panels.ui:149
-#: resources/ui/adw/aperture-panels.ui:176
-#: resources/ui/adw/aperture-panels.ui:199 resources/ui/adw/fire.ui:52
-#: resources/ui/adw/fire.ui:85 resources/ui/adw/fire.ui:118
-#: resources/ui/adw/fire.ui:141 resources/ui/adw/fire.ui:163
-#: resources/ui/adw/fire.ui:185 resources/ui/adw/fire.ui:207
-#: resources/ui/adw/fire.ui:265 resources/ui/adw/morph.ui:36
-#: resources/ui/adw/morph.ui:61 resources/ui/adw/morph.ui:94
-#: resources/ui/adw/wormhole.ui:36 resources/ui/adw/wormhole.ui:69
-#: resources/ui/adw/wormhole.ui:102 resources/ui/adw/wormhole.ui:135
-#: resources/ui/adw/wormhole.ui:169 resources/ui/adw/shredder.ui:36
-#: resources/ui/adw/shredder.ui:69 resources/ui/adw/shredder.ui:102
-#: resources/ui/adw/shredder.ui:124 resources/ui/adw/venetian-blinds.ui:36
-#: resources/ui/adw/venetian-blinds.ui:69
-#: resources/ui/adw/venetian-blinds.ui:102
-#: resources/ui/adw/venetian-blinds.ui:124
-#: resources/ui/adw/venetian-blinds.ui:146
+#: resources/ui/adw/mushroom.ui:427 resources/ui/adw/energize-a.ui:36
+#: resources/ui/adw/energize-a.ui:69 resources/ui/adw/energize-a.ui:94
+#: resources/ui/adw/pixelate.ui:36 resources/ui/adw/pixelate.ui:69
+#: resources/ui/adw/pixelate.ui:102 resources/ui/adw/tv.ui:36
+#: resources/ui/adw/tv.ui:69 resources/ui/adw/tv.ui:91
+#: resources/ui/adw/tv.ui:116
 msgid "Reset to Default Value"
 msgstr "Auf Standardwert zurücksetzen"
 
-#: resources/ui/adw/apparition.ui:48 resources/ui/adw/matrix.ui:80
+#: resources/ui/adw/broken-glass.ui:48
+msgid "Shard Shape"
+msgstr ""
+
+#: resources/ui/adw/broken-glass.ui:52
+msgid "Irregular"
+msgstr ""
+
+#: resources/ui/adw/broken-glass.ui:53
+msgid "Hexagons"
+msgstr ""
+
+#: resources/ui/adw/broken-glass.ui:72 resources/ui/adw/tv-glitch.ui:47
+#: resources/ui/adw/glitch.ui:47 resources/ui/adw/matrix.ui:47
+#: resources/ui/adw/wisps.ui:47 resources/ui/adw/energize-b.ui:48
+#: resources/ui/adw/glide.ui:47 resources/ui/adw/incinerate.ui:47
+#: resources/ui/adw/hexagon.ui:47 resources/ui/adw/fire.ui:63
+#: resources/ui/adw/snap.ui:47 resources/ui/adw/energize-a.ui:47
+msgid "Scale"
+msgstr "Größe"
+
+#: resources/ui/adw/broken-glass.ui:105
+msgid "Gravity"
+msgstr "Schwerkraft"
+
+#: resources/ui/adw/broken-glass.ui:138
+msgid "Blow Force"
+msgstr "Schlagkraft"
+
+#: resources/ui/adw/broken-glass.ui:171
+msgid "Shatter From Pointer Location"
+msgstr "Von Mauszeigerposition zerbrechen"
+
+#: resources/ui/adw/broken-glass.ui:172
+msgid ""
+"The shards will fly away from where your mouse pointer was when closing the "
+"window."
+msgstr ""
+"Die Scherben fliegen von der Stelle weg, an der sich Ihr Mauszeiger beim "
+"Schließen des Fensters befand."
+
+#: resources/ui/adw/tv-glitch.ui:80 resources/ui/adw/glitch.ui:80
+#: resources/ui/adw/morph.ui:72
+msgid "Strength"
+msgstr "Stärke"
+
+#: resources/ui/adw/tv-glitch.ui:113 resources/ui/adw/glitch.ui:113
+#: resources/ui/adw/aura-glow.ui:112 resources/ui/adw/fire.ui:96
+msgid "Speed"
+msgstr "Geschwindigkeit"
+
+#: resources/ui/adw/tv-glitch.ui:146 resources/ui/adw/glitch.ui:146
+#: resources/ui/adw/wisps.ui:80 resources/ui/adw/energize-b.ui:81
+#: resources/ui/adw/materialize.ui:136 resources/ui/adw/portal.ui:146
+#: resources/ui/adw/incinerate.ui:136 resources/ui/adw/snap.ui:80
+#: resources/ui/adw/energize-a.ui:80 resources/ui/adw/tv.ui:102
+msgid "Color"
+msgstr "Farbe"
+
+#: resources/ui/adw/matrix.ui:80 resources/ui/adw/apparition.ui:48
 #: resources/ui/adw/shredder.ui:80
 msgid "Randomness"
 msgstr "Zufälligkeit"
 
-#: resources/ui/adw/apparition.ui:81
-msgid "Twirl Intensity"
-msgstr "Wirbelintensität"
+#: resources/ui/adw/matrix.ui:113
+msgid "Vertical Overshooting"
+msgstr "Vertikales Überschießen"
 
-#: resources/ui/adw/apparition.ui:114
-msgid "Shake Intensity"
-msgstr "Wackelintensität"
+#: resources/ui/adw/matrix.ui:146
+msgid "Trail Color"
+msgstr "Farbe der Spur"
 
-#: resources/ui/adw/apparition.ui:147
-msgid "Suction Intensity"
-msgstr "Saugintensität"
+#: resources/ui/adw/matrix.ui:171
+msgid "Tip Color"
+msgstr "Farbe der Spitze"
+
+#: resources/ui/adw/wormhole.ui:47
+msgid "Void Size"
+msgstr ""
+
+#: resources/ui/adw/wormhole.ui:80
+msgid "Tunnel Depth"
+msgstr ""
+
+#: resources/ui/adw/wormhole.ui:113
+msgid "Funnel Size"
+msgstr ""
+
+#: resources/ui/adw/wormhole.ui:146
+msgid "Bounce"
+msgstr ""
+
+#: resources/ui/adw/wormhole.ui:147
+msgid "How much the desktop bounces when the effect lands (0 = no bounce)."
+msgstr ""
+
+#: resources/ui/adw/doom.ui:47
+msgid "Horizontal Scale"
+msgstr "Horizontale Skalierung"
+
+#: resources/ui/adw/doom.ui:80
+msgid "Vertical Scale"
+msgstr "Vertikale Skalierung"
+
+#: resources/ui/adw/doom.ui:113 resources/ui/adw/pixel-wheel.ui:80
+#: resources/ui/adw/pixel-wipe.ui:47 resources/ui/adw/pixelate.ui:80
+msgid "Pixel Size"
+msgstr "Pixelgröße"
+
+#: resources/ui/adw/rgbwarp.ui:55
+msgid "Brightness"
+msgstr "Helligkeit"
+
+#: resources/ui/adw/rgbwarp.ui:93
+msgid "Red Speed"
+msgstr "Rote Geschwindigkeit"
+
+#: resources/ui/adw/rgbwarp.ui:130
+msgid "Green Speed"
+msgstr "Grüne Geschwindigkeit"
+
+#: resources/ui/adw/rgbwarp.ui:167
+msgid "Blue Speed"
+msgstr "Blaue Geschwindigkeit"
+
+#: resources/ui/adw/paint-brush.ui:47
+msgid "Brush Size"
+msgstr "Pinselgröße"
+
+#: resources/ui/adw/trex.ui:47
+msgid "Claw Scratch Scale"
+msgstr "Kratzergröße"
+
+#: resources/ui/adw/trex.ui:80
+msgid "Claw Scratch Count"
+msgstr "Kratzeranzahl"
+
+#: resources/ui/adw/trex.ui:113
+msgid "Warp Effect"
+msgstr "Warp-Effekt"
+
+#: resources/ui/adw/trex.ui:146
+msgid "Flash Color"
+msgstr "Blitzfarbe"
 
 #: resources/ui/adw/aura-glow.ui:47
 msgid "Random Color"
@@ -427,11 +603,6 @@ msgstr "Zufällige Farbe"
 #: resources/ui/adw/aura-glow.ui:69
 msgid "Start Hue"
 msgstr "Start-Farbton"
-
-#: resources/ui/adw/aura-glow.ui:112 resources/ui/adw/glitch.ui:113
-#: resources/ui/adw/tv-glitch.ui:113 resources/ui/adw/fire.ui:96
-msgid "Speed"
-msgstr "Geschwindigkeit"
 
 #: resources/ui/adw/aura-glow.ui:145
 msgid "Saturation"
@@ -449,59 +620,25 @@ msgstr "Kantenhärte"
 msgid "Blur Amount"
 msgstr "Intensität"
 
-#: resources/ui/adw/broken-glass.ui:48 resources/ui/adw/energize-a.ui:47
-#: resources/ui/adw/energize-b.ui:48 resources/ui/adw/glide.ui:47
-#: resources/ui/adw/glitch.ui:47 resources/ui/adw/hexagon.ui:47
-#: resources/ui/adw/incinerate.ui:47 resources/ui/adw/matrix.ui:47
-#: resources/ui/adw/snap.ui:47 resources/ui/adw/tv-glitch.ui:47
-#: resources/ui/adw/wisps.ui:47 resources/ui/adw/fire.ui:63
-msgid "Scale"
-msgstr "Größe"
-
-#: resources/ui/adw/broken-glass.ui:81
-msgid "Gravity"
-msgstr "Schwerkraft"
-
-#: resources/ui/adw/broken-glass.ui:114
-msgid "Blow Force"
-msgstr "Schlagkraft"
-
-#: resources/ui/adw/broken-glass.ui:147
-msgid "Shatter From Pointer Location"
-msgstr "Von Mauszeigerposition zerbrechen"
-
-#: resources/ui/adw/broken-glass.ui:148
-msgid ""
-"The shards will fly away from where your mouse pointer was when closing the "
-"window."
+#: resources/ui/adw/materialize.ui:47
+msgid "Start Scale"
 msgstr ""
-"Die Scherben fliegen von der Stelle weg, an der sich Ihr Mauszeiger beim "
-"Schließen des Fensters befand."
 
-#: resources/ui/adw/doom.ui:47
-msgid "Horizontal Scale"
-msgstr "Horizontale Skalierung"
+#: resources/ui/adw/materialize.ui:80
+msgid "Steps"
+msgstr ""
 
-#: resources/ui/adw/doom.ui:80
-msgid "Vertical Scale"
-msgstr "Vertikale Skalierung"
+#: resources/ui/adw/materialize.ui:81
+msgid "Zero gives a smooth animation."
+msgstr ""
 
-#: resources/ui/adw/doom.ui:113 resources/ui/adw/pixelate.ui:80
-#: resources/ui/adw/pixel-wheel.ui:80 resources/ui/adw/pixel-wipe.ui:47
-msgid "Pixel Size"
-msgstr "Pixelgröße"
+#: resources/ui/adw/materialize.ui:114
+msgid "Use System Accent Color"
+msgstr ""
 
-#: resources/ui/adw/energize-a.ui:80 resources/ui/adw/energize-b.ui:81
-#: resources/ui/adw/glitch.ui:146 resources/ui/adw/incinerate.ui:136
-#: resources/ui/adw/materialize.ui:136 resources/ui/adw/portal.ui:146
-#: resources/ui/adw/snap.ui:80 resources/ui/adw/tv-glitch.ui:146
-#: resources/ui/adw/tv.ui:47 resources/ui/adw/wisps.ui:80
-msgid "Color"
-msgstr "Farbe"
-
-#: resources/ui/adw/focus.ui:87
-msgid "Blur Quality"
-msgstr "Qualität"
+#: resources/ui/adw/pixel-wheel.ui:47
+msgid "Spoke Count"
+msgstr "Anzahl der Speichen"
 
 #: resources/ui/adw/glide.ui:80
 msgid "Squish"
@@ -515,10 +652,50 @@ msgstr "Neigen"
 msgid "Shift"
 msgstr "Verschiebung"
 
-#: resources/ui/adw/glitch.ui:80 resources/ui/adw/tv-glitch.ui:80
-#: resources/ui/adw/morph.ui:72
-msgid "Strength"
-msgstr "Stärke"
+#: resources/ui/adw/paper.ui:47
+msgid "Paper Back Color"
+msgstr ""
+
+#: resources/ui/adw/paper.ui:48
+msgid "Shows where the window is folded over."
+msgstr ""
+
+#: resources/ui/adw/apparition.ui:81
+msgid "Twirl Intensity"
+msgstr "Wirbelintensität"
+
+#: resources/ui/adw/apparition.ui:114
+msgid "Shake Intensity"
+msgstr "Wackelintensität"
+
+#: resources/ui/adw/apparition.ui:147
+msgid "Suction Intensity"
+msgstr "Saugintensität"
+
+#: resources/ui/adw/portal.ui:47
+msgid "Rotation Speed"
+msgstr "Rotationsgeschwindigkeit"
+
+#: resources/ui/adw/portal.ui:80
+msgid "Whirling"
+msgstr "Verwirbelung"
+
+#: resources/ui/adw/portal.ui:113
+msgid "Details"
+msgstr "Details"
+
+#: resources/ui/adw/incinerate.ui:80
+msgid "Turbulence"
+msgstr "Turbulenz"
+
+#: resources/ui/adw/incinerate.ui:113
+msgid "Start at Pointer"
+msgstr "Start am Mauszeiger"
+
+#: resources/ui/adw/incinerate.ui:114
+msgid "If disabled, a random location will be chosen."
+msgstr ""
+"Wenn diese Option deaktiviert ist, wird ein zufälliger Start ausgewählt."
 
 #: resources/ui/adw/hexagon.ui:80
 msgid "Mesh Line Width"
@@ -540,118 +717,101 @@ msgstr "Additives Mischen"
 msgid "You may want to enable this for dark window themes."
 msgstr "Für dunkle Fensterthemen sollten Sie diese Option aktivieren."
 
-#: resources/ui/adw/incinerate.ui:80
-msgid "Turbulence"
-msgstr "Turbulenz"
-
-#: resources/ui/adw/incinerate.ui:113
-msgid "Start at Pointer"
-msgstr "Start am Mauszeiger"
-
-#: resources/ui/adw/incinerate.ui:114
-msgid "If disabled, a random location will be chosen."
-msgstr ""
-"Wenn diese Option deaktiviert ist, wird ein zufälliger Start ausgewählt."
-
-#: resources/ui/adw/materialize.ui:47
-msgid "Start Scale"
+#: resources/ui/adw/venetian-blinds.ui:47
+msgid "Number of Slats"
 msgstr ""
 
-#: resources/ui/adw/materialize.ui:80
-msgid "Steps"
+#: resources/ui/adw/venetian-blinds.ui:80
+msgid "Delay"
 msgstr ""
 
-#: resources/ui/adw/materialize.ui:81
-msgid "Zero gives a smooth animation."
+#: resources/ui/adw/venetian-blinds.ui:113
+msgid "Perspective"
 msgstr ""
 
-#: resources/ui/adw/materialize.ui:114
-msgid "Use System Accent Color"
+#: resources/ui/adw/venetian-blinds.ui:135
+msgid "Pull Up"
 msgstr ""
 
-#: resources/ui/adw/matrix.ui:113
-msgid "Vertical Overshooting"
-msgstr "Vertikales Überschießen"
+#: resources/ui/adw/shredder.ui:47
+msgid "Number of Strips"
+msgstr ""
 
-#: resources/ui/adw/matrix.ui:146
-msgid "Trail Color"
-msgstr "Farbe der Spur"
+#: resources/ui/adw/shredder.ui:113
+msgid "Rough Edges"
+msgstr ""
 
-#: resources/ui/adw/matrix.ui:171
-msgid "Tip Color"
-msgstr "Farbe der Spitze"
+#: resources/ui/adw/fire.ui:14
+msgid "Presets"
+msgstr "Voreinstellungen"
 
-#: resources/ui/adw/mushroom.ui:55
-msgid "Effect Presets"
-msgstr "Effekteinstellungen"
-
-#: resources/ui/adw/mushroom.ui:61 resources/ui/adw/fire.ui:19
+#: resources/ui/adw/fire.ui:19 resources/ui/adw/mushroom.ui:61
 msgid "Choose a Preset"
 msgstr "Wählen Sie eine Voreinstellung"
 
-#: resources/ui/adw/mushroom.ui:73
-msgid "Scale Style"
-msgstr "Stil-Skalierung"
+#: resources/ui/adw/fire.ui:129
+msgid "3D Noise"
+msgstr "3D-Rauschen"
 
-#: resources/ui/adw/mushroom.ui:74
-msgid "8Bit --- Smooth"
-msgstr "8 Bit --- Weich"
+#: resources/ui/adw/fire.ui:130
+msgid "Creates a more dynamic fire but requires more GPU power."
+msgstr "Erzeugt ein dynamischeres Feuer, erfordert jedoch mehr GPU-Leistung."
 
-#: resources/ui/adw/mushroom.ui:112
-msgid "Spark Count"
-msgstr "Funkel-Anzahl"
+#: resources/ui/adw/fire.ui:152
+msgid "Use Random Color"
+msgstr ""
 
-#: resources/ui/adw/mushroom.ui:150
-msgid "Spark Rotation"
-msgstr "Funkel-Rotation"
+#: resources/ui/adw/fire.ui:174
+msgid "Burn Closing Windows from Bottom to Top"
+msgstr ""
 
-#: resources/ui/adw/mushroom.ui:188
-msgid "Spark Color"
-msgstr "Funkel-Farbe"
+#: resources/ui/adw/fire.ui:196
+msgid "Burn Opening Windows from Bottom to Top"
+msgstr ""
 
-#: resources/ui/adw/mushroom.ui:222
-msgid "Rays Color"
-msgstr "Farbstrahlen"
+#: resources/ui/adw/fire.ui:218
+msgid "Gradient"
+msgstr "Farbverlauf"
 
-#: resources/ui/adw/mushroom.ui:256
-msgid "Star Rings Count"
-msgstr "Anzahl Sternringe"
+#: resources/ui/adw/team-rocket.ui:54
+msgid "Animation Split"
+msgstr "Animations-Teilung"
 
-#: resources/ui/adw/mushroom.ui:294
-msgid "Star Ring Rotation"
-msgstr "Rotation Sternringe"
+#: resources/ui/adw/team-rocket.ui:91
+msgid "Rotate Window"
+msgstr "Fenster drehen"
 
-#: resources/ui/adw/mushroom.ui:332
-msgid "Stars Count Per Ring"
-msgstr "Sterne pro Ring"
+#: resources/ui/adw/team-rocket.ui:114
+msgid "Horizontal Sparkle Position"
+msgstr "Horizontale Funkel-Position"
 
-#: resources/ui/adw/mushroom.ui:370
-msgid "Star Gradient"
-msgstr "Stern-Verlauf"
+#: resources/ui/adw/team-rocket.ui:151
+msgid "Vertical Sparkle Position"
+msgstr "Vertikale Funkel-Position"
 
-#: resources/ui/adw/paint-brush.ui:47
-msgid "Brush Size"
-msgstr "Pinselgröße"
+#: resources/ui/adw/team-rocket.ui:189
+msgid "Sparkle Size"
+msgstr "Funkeln-Größe"
 
-#: resources/ui/adw/pixelate.ui:47
-msgid "Noise"
-msgstr "Rauschen"
+#: resources/ui/adw/team-rocket.ui:226
+msgid "Sparkle Rotation"
+msgstr "Funkeln-Rotation"
 
-#: resources/ui/adw/pixel-wheel.ui:47
-msgid "Spoke Count"
-msgstr "Anzahl der Speichen"
+#: resources/ui/adw/morph.ui:47
+msgid "Style"
+msgstr ""
 
-#: resources/ui/adw/portal.ui:47
-msgid "Rotation Speed"
-msgstr "Rotationsgeschwindigkeit"
+#: resources/ui/adw/morph.ui:51
+msgid "Liquid Flow"
+msgstr ""
 
-#: resources/ui/adw/portal.ui:80
-msgid "Whirling"
-msgstr "Verwirbelung"
+#: resources/ui/adw/morph.ui:52
+msgid "Melt"
+msgstr ""
 
-#: resources/ui/adw/portal.ui:113
-msgid "Details"
-msgstr "Details"
+#: resources/ui/adw/focus.ui:87
+msgid "Blur Quality"
+msgstr "Qualität"
 
 #: resources/ui/adw/prefs.ui:65
 msgid "Effect Profile Constraints"
@@ -725,62 +885,6 @@ msgstr "Alle Aktivieren"
 msgid "Disable All"
 msgstr "Alle Deaktivieren"
 
-#: resources/ui/adw/rgbwarp.ui:55
-msgid "Brightness"
-msgstr "Helligkeit"
-
-#: resources/ui/adw/rgbwarp.ui:93
-msgid "Red Speed"
-msgstr "Rote Geschwindigkeit"
-
-#: resources/ui/adw/rgbwarp.ui:130
-msgid "Green Speed"
-msgstr "Grüne Geschwindigkeit"
-
-#: resources/ui/adw/rgbwarp.ui:167
-msgid "Blue Speed"
-msgstr "Blaue Geschwindigkeit"
-
-#: resources/ui/adw/team-rocket.ui:54
-msgid "Animation Split"
-msgstr "Animations-Teilung"
-
-#: resources/ui/adw/team-rocket.ui:91
-msgid "Rotate Window"
-msgstr "Fenster drehen"
-
-#: resources/ui/adw/team-rocket.ui:114
-msgid "Horizontal Sparkle Position"
-msgstr "Horizontale Funkel-Position"
-
-#: resources/ui/adw/team-rocket.ui:151
-msgid "Vertical Sparkle Position"
-msgstr "Vertikale Funkel-Position"
-
-#: resources/ui/adw/team-rocket.ui:189
-msgid "Sparkle Size"
-msgstr "Funkeln-Größe"
-
-#: resources/ui/adw/team-rocket.ui:226
-msgid "Sparkle Rotation"
-msgstr "Funkeln-Rotation"
-
-#: resources/ui/adw/trex.ui:47
-msgid "Claw Scratch Scale"
-msgstr "Kratzergröße"
-
-#: resources/ui/adw/trex.ui:80
-msgid "Claw Scratch Count"
-msgstr "Kratzeranzahl"
-
-#: resources/ui/adw/trex.ui:113
-msgid "Warp Effect"
-msgstr "Warp-Effekt"
-
-#: resources/ui/adw/trex.ui:146
-msgid "Flash Color"
-msgstr "Blitzfarbe"
-
 #: resources/ui/adw/aperture-panels.ui:47
 msgid "Panel Size [px]"
 msgstr ""
@@ -851,163 +955,97 @@ msgstr ""
 msgid "Transparent"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:160
+#: resources/ui/adw/aperture-panels.ui:142
+msgid "Star Field"
+msgstr ""
+
+#: resources/ui/adw/aperture-panels.ui:143
+msgid "Nebula"
+msgstr ""
+
+#: resources/ui/adw/aperture-panels.ui:162
 msgid "Border Style"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:164
+#: resources/ui/adw/aperture-panels.ui:166
 msgid "None"
 msgstr "Keiner"
 
-#: resources/ui/adw/aperture-panels.ui:165
+#: resources/ui/adw/aperture-panels.ui:167
 msgid "While Flipping"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:166
+#: resources/ui/adw/aperture-panels.ui:168
 msgid "Ahead of the Wave"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:167
+#: resources/ui/adw/aperture-panels.ui:169
 msgid "Behind the Wave"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:168
+#: resources/ui/adw/aperture-panels.ui:170
 msgid "Ahead of and Behind the Wave"
 msgstr ""
 
-#: resources/ui/adw/aperture-panels.ui:187
+#: resources/ui/adw/aperture-panels.ui:189
 msgid "Border Color"
 msgstr ""
 
-#: resources/ui/adw/fire.ui:14
-msgid "Presets"
-msgstr "Voreinstellungen"
+#: resources/ui/adw/mushroom.ui:55
+msgid "Effect Presets"
+msgstr "Effekteinstellungen"
 
-#: resources/ui/adw/fire.ui:129
-msgid "3D Noise"
-msgstr "3D-Rauschen"
+#: resources/ui/adw/mushroom.ui:73
+msgid "Scale Style"
+msgstr "Stil-Skalierung"
 
-#: resources/ui/adw/fire.ui:130
-msgid "Creates a more dynamic fire but requires more GPU power."
-msgstr "Erzeugt ein dynamischeres Feuer, erfordert jedoch mehr GPU-Leistung."
+#: resources/ui/adw/mushroom.ui:74
+msgid "8Bit --- Smooth"
+msgstr "8 Bit --- Weich"
 
-#: resources/ui/adw/fire.ui:152
-msgid "Use Random Color"
+#: resources/ui/adw/mushroom.ui:112
+msgid "Spark Count"
+msgstr "Funkel-Anzahl"
+
+#: resources/ui/adw/mushroom.ui:150
+msgid "Spark Rotation"
+msgstr "Funkel-Rotation"
+
+#: resources/ui/adw/mushroom.ui:188
+msgid "Spark Color"
+msgstr "Funkel-Farbe"
+
+#: resources/ui/adw/mushroom.ui:222
+msgid "Rays Color"
+msgstr "Farbstrahlen"
+
+#: resources/ui/adw/mushroom.ui:256
+msgid "Star Rings Count"
+msgstr "Anzahl Sternringe"
+
+#: resources/ui/adw/mushroom.ui:294
+msgid "Star Ring Rotation"
+msgstr "Rotation Sternringe"
+
+#: resources/ui/adw/mushroom.ui:332
+msgid "Stars Count Per Ring"
+msgstr "Sterne pro Ring"
+
+#: resources/ui/adw/mushroom.ui:370
+msgid "Star Gradient"
+msgstr "Stern-Verlauf"
+
+#: resources/ui/adw/pixelate.ui:47
+msgid "Noise"
+msgstr "Rauschen"
+
+#: resources/ui/adw/tv.ui:47
+msgid "Scaling"
 msgstr ""
 
-#: resources/ui/adw/fire.ui:174
-msgid "Burn Closing Windows from Bottom to Top"
+#: resources/ui/adw/tv.ui:80
+msgid "Glowing Line"
 msgstr ""
-
-#: resources/ui/adw/fire.ui:196
-msgid "Burn Opening Windows from Bottom to Top"
-msgstr ""
-
-#: resources/ui/adw/fire.ui:218
-msgid "Gradient"
-msgstr "Farbverlauf"
-
-#: resources/ui/adw/morph.ui:47
-msgid "Style"
-msgstr ""
-
-#: resources/ui/adw/morph.ui:48
-msgid ""
-"Liquid flow swirls the area into the window. Melt makes each image flow "
-"along its own edges."
-msgstr ""
-
-#: resources/ui/adw/morph.ui:52
-msgid "Liquid Flow"
-msgstr ""
-
-#: resources/ui/adw/morph.ui:53
-msgid "Melt"
-msgstr ""
-
-#: resources/ui/adw/wormhole.ui:47
-msgid "Void Size"
-msgstr ""
-
-#: resources/ui/adw/wormhole.ui:80
-msgid "Tunnel Depth"
-msgstr ""
-
-#: resources/ui/adw/wormhole.ui:113
-msgid "Funnel Size"
-msgstr ""
-
-#: resources/ui/adw/wormhole.ui:146
-msgid "Bounce"
-msgstr ""
-
-#: resources/ui/adw/wormhole.ui:147
-msgid "How much the desktop bounces when the effect lands (0 = no bounce)."
-msgstr ""
-
-#: resources/ui/adw/shredder.ui:47
-msgid "Number of Strips"
-msgstr ""
-
-#: resources/ui/adw/shredder.ui:113
-msgid "Rough Edges"
-msgstr ""
-
-#: resources/ui/adw/venetian-blinds.ui:47
-msgid "Number of Slats"
-msgstr ""
-
-#: resources/ui/adw/venetian-blinds.ui:80
-msgid "Delay"
-msgstr ""
-
-#: resources/ui/adw/venetian-blinds.ui:113
-msgid "Perspective"
-msgstr ""
-
-#: resources/ui/adw/venetian-blinds.ui:135
-msgid "Pull Up"
-msgstr ""
-
-#: resources/ui/common/menus.ui:13
-msgid "Visit Homepage"
-msgstr "Homepage besuchen"
-
-#: resources/ui/common/menus.ui:21
-msgid "View Matching Wallpapers"
-msgstr "Passende Bildschirmhintergründe anzeigen"
-
-#: resources/ui/common/menus.ui:25
-msgid "View Donors Hall-of-Fame"
-msgstr "Unterstützer-Hall-of-Fame anzeigen"
-
-#: resources/ui/common/menus.ui:31
-msgid "Donate"
-msgstr "Spenden"
-
-#: resources/ui/common/menus.ui:50
-msgid "Report a Bug"
-msgstr "Fehler melden"
-
-#: resources/ui/common/menus.ui:54
-msgid "Create an Effect"
-msgstr "Einen Effekt hinzufügen"
-
-#: resources/ui/common/menus.ui:58
-msgid "Translate"
-msgstr "Übersetzen"
-
-#: resources/ui/common/menus.ui:64
-msgid "Open Effect-Profile Directory"
-msgstr "Effektprofil-Verzeichnis öffnen"
-
-#: resources/ui/common/menus.ui:70
-msgid "About Burn-My-Windows"
-msgstr "Über Burn-My-Windows"
-
-#: resources/ui/common/menus.ui:81
-msgid "Add New Profile..."
-msgstr "Neues Profil hinzufügen..."
 
 #~ msgid "Color Speed"
 #~ msgstr "Farbgeschwindigkeit"
