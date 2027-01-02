@@ -564,7 +564,7 @@ GitHub: <a href='https://github.com/sponsors/schneegans'>https://github.com/spon
 
     // As we do not have something like a destructor, we just listen for the destroy
     // signal of our main widget.
-    this._widget.connect('destroy', () => {
+    window.connect('close-request', () => {
       // Unregister our resources.
       Gio.resources_unregister(this._resources);
 
@@ -575,6 +575,16 @@ GitHub: <a href='https://github.com/sponsors/schneegans'>https://github.com/spon
       if (this._showUpdateInfoTimeout > 0) {
         GLib.source_remove(this._showUpdateInfoTimeout);
       }
+
+      this._resources             = null;
+      this._builder               = null;
+      this._widget                = null;
+      this._settings              = null;
+      this._profileManager        = null;
+      this._dbusConnection        = null;
+      this._searchEntry           = null;
+      this._activeProfile         = null;
+      this._showUpdateInfoTimeout = null;
     });
 
     window.add(this._widget);

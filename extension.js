@@ -397,6 +397,7 @@ export default class BurnMyWindows extends Extension {
 
     // Disable the window-picking D-Bus API.
     this._windowPicker.unexport();
+    this._windowPicker = null;
 
     global.window_manager.disconnect(this._killEffectsSignal);
 
@@ -415,7 +416,8 @@ export default class BurnMyWindows extends Extension {
     WindowPreview.prototype._restack   = this._origRestack;
     WindowPreview.prototype._init      = this._origInit;
 
-    this._settings = null;
+    this._settings      = null;
+    this._shellSettings = null;
   }
 
   // ----------------------------------------------------------------------- private stuff
